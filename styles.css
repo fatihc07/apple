@@ -1,0 +1,613 @@
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-light: #fbfbfd;
+  --bg-dark: #000000;
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  --accent-blue: #0071e3;
+  --accent-blue-hover: #0077ed;
+  --footer-bg: #f5f5f7;
+  --border-light: #d2d2d7;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: var(--bg-light);
+  line-height: 1.47059;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 1. Satır: Navbar */
+.navbar-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(251, 251, 253, 0.85);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 48px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  color: var(--text-primary);
+  z-index: 2;
+  transition: opacity 0.2s ease;
+}
+
+.nav-logo:hover {
+  opacity: 0.7;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 auto;
+}
+
+.nav-menu a {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-primary);
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-menu a:hover {
+  opacity: 1;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 30px;
+  height: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 1.5px;
+  background-color: var(--text-primary);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* 2. Satır: Hero (iPhone) */
+.hero-section {
+  background-color: #000000;
+  color: #f5f5f7;
+  text-align: center;
+  padding: 64px 20px 0;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: clamp(44px, 7vw, 76px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.hero-subtitle {
+  margin-top: 10px;
+  font-size: clamp(18px, 2.5vw, 26px);
+  font-weight: 400;
+  color: #a1a1a6;
+}
+
+.btn-shop {
+  margin-top: 22px;
+  display: inline-block;
+  padding: 11px 28px;
+  border-radius: 980px;
+  background-color: var(--accent-blue);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-shop:hover {
+  background-color: var(--accent-blue-hover);
+  transform: translateY(-1px);
+}
+
+.hero-image-wrap {
+  margin-top: 36px;
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 24px 24px 0 0;
+}
+
+/* 3. Satır: 4 col x 3 = 12 col, 2 satır = 6 fotoğraf (ekranı tam kaplayan) */
+.grid-six-section {
+  width: 100%;
+}
+
+.grid-six {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  width: 100%;
+}
+
+.grid-six-item {
+  position: relative;
+  height: 440px;
+  overflow: hidden;
+}
+
+.grid-six-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.grid-six-item:hover img {
+  transform: scale(1.04);
+}
+
+.grid-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.15) 55%, transparent 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px;
+}
+
+.grid-overlay h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.grid-overlay p {
+  font-size: 15px;
+  color: #d2d2d7;
+  margin-top: 4px;
+}
+
+/* 4. Satır: col-6 bölünmüş 2 fotoğraf, 2 satır = 4 fotoğraf, aralarında margin */
+.grid-four-section {
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+.grid-four {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.grid-four-item {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.grid-four-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.grid-four-item:hover img {
+  transform: scale(1.03);
+}
+
+.grid-four-caption {
+  position: absolute;
+  top: 28px;
+  left: 28px;
+  right: 28px;
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
+
+.grid-four-caption h3 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.grid-four-caption p {
+  font-size: 16px;
+  margin-top: 4px;
+  color: #f5f5f7;
+}
+
+/* 5. Satır: 1000px boyunda Apple TV+ Carousel */
+.tv-carousel-section {
+  width: 100%;
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.tv-carousel-viewport {
+  position: relative;
+  width: 100%;
+  height: 1000px;
+  overflow: hidden;
+}
+
+.tv-carousel-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.85s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+.tv-slide {
+  position: relative;
+  min-width: 100%;
+  height: 1000px;
+  background: var(--bg-grad);
+  overflow: hidden;
+}
+
+.tv-slide-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.72;
+}
+
+.tv-slide-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.25) 60%, transparent 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 28px;
+  padding: 64px 56px;
+  color: #ffffff;
+}
+
+/* Her carousel fotoğrafının solunda buton */
+.tv-watch-btn {
+  flex-shrink: 0;
+  padding: 14px 30px;
+  border-radius: 980px;
+  border: none;
+  background-color: #ffffff;
+  color: #1d1d1f;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.tv-watch-btn:hover {
+  background-color: #e8e8ed;
+  transform: scale(1.04);
+}
+
+.tv-slide-info {
+  max-width: 560px;
+}
+
+.tv-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a1a1a6;
+  margin-bottom: 8px;
+}
+
+.tv-slide-info h2 {
+  font-size: clamp(32px, 4.5vw, 56px);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.tv-slide-info p {
+  margin-top: 10px;
+  font-size: 17px;
+  color: #e5e5ea;
+}
+
+.tv-dots {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 5;
+}
+
+.tv-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.tv-dot.active {
+  background-color: #ffffff;
+  transform: scale(1.2);
+}
+
+/* 6. Satır: 500px boyunda yatayda kayan carousel, her kartın arası 20px margin */
+.mini-carousel-section {
+  padding: 28px 0;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.mini-carousel-viewport {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.mini-carousel-track {
+  display: flex;
+  height: 100%;
+  padding-left: 20px;
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+.mini-card {
+  position: relative;
+  flex: 0 0 380px;
+  height: 500px;
+  margin-right: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.mini-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.mini-card:hover img {
+  transform: scale(1.04);
+}
+
+.mini-card-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  padding: 8px 16px;
+  border-radius: 980px;
+  background-color: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Footer: 5 ayrı column, her column'da 10 menü listesi ve ortalanmış */
+.site-footer {
+  background-color: var(--footer-bg);
+  color: var(--text-secondary);
+  padding: 48px 20px 32px;
+  border-top: 1px solid var(--border-light);
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  justify-items: center;
+  text-align: center;
+}
+
+.footer-col h4 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+}
+
+.footer-col a {
+  font-size: 12px;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.footer-col a:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: 36px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+  font-size: 12px;
+}
+
+/* Responsive Tasarım */
+@media (max-width: 1024px) {
+  .nav-menu {
+    gap: 16px;
+  }
+
+  .grid-six {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tv-carousel-viewport,
+  .tv-slide {
+    height: 720px;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 48px;
+    left: 0;
+    right: 0;
+    background-color: rgba(251, 251, 253, 0.98);
+    flex-direction: column;
+    gap: 0;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-light);
+    display: none;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-menu a {
+    display: block;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .grid-six {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-six-item {
+    height: 360px;
+  }
+
+  .grid-four {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-four-item {
+    height: 360px;
+  }
+
+  .tv-carousel-viewport,
+  .tv-slide {
+    height: 540px;
+  }
+
+  .tv-slide-overlay {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 36px 24px 56px;
+    gap: 16px;
+  }
+
+  .mini-carousel-viewport {
+    height: 400px;
+  }
+
+  .mini-card {
+    flex: 0 0 280px;
+    height: 400px;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-columns {
+    grid-template-columns: 1fr;
+  }
+}

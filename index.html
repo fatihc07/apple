@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple — V 1.0</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. Satır: Navbar (En solda Apple logosu, yatayda ortalanmış 10 sayfa) -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" aria-label="Ana Menü">
+      <a href="#" class="nav-logo" aria-label="Apple Ana Sayfa">
+        <svg viewBox="0 0 17 20" width="17" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M15.07 10.61c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.34-.14-2.64.8-3.32.8-.69 0-1.74-.78-2.87-.76-1.46.02-2.82.86-3.57 2.17-1.54 2.66-.39 6.6 1.09 8.76.73 1.05 1.59 2.23 2.73 2.19 1.1-.04 1.52-.71 2.85-.71 1.32 0 1.7.71 2.86.69 1.19-.02 1.94-1.07 2.66-2.13.85-1.23 1.19-2.43 1.21-2.49-.03-.01-2.32-.89-2.34-3.48zM12.9 4.21c.6-.73 1.01-1.74.9-2.75-.87.04-1.93.58-2.55 1.31-.55.64-1.04 1.67-.91 2.66.97.08 1.96-.49 2.56-1.22z"/>
+        </svg>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#store">Store</a></li>
+        <li><a href="#mac">Mac</a></li>
+        <li><a href="#ipad">iPad</a></li>
+        <li><a href="#iphone">iPhone</a></li>
+        <li><a href="#watch">Watch</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#airpods">AirPods</a></li>
+        <li><a href="#tv-home">TV &amp; Home</a></li>
+        <li><a href="#entertainment">Entertainment</a></li>
+        <li><a href="#support">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. Satır: Büyük iPhone yazısı, altında Shop butonu, altında ortalanmış iPhone fotoğrafı -->
+    <section id="iphone" class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">iPhone</h1>
+        <p class="hero-subtitle">Titanium. So strong. So light. So Pro.</p>
+        <a href="#shop" class="btn-shop">Shop</a>
+        <div class="hero-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=1200&q=85"
+            alt="iPhone 15 Pro"
+            class="hero-image"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Satır: Her biri 4 col (12 col sisteminde 3'lü) ekranı tam kaplayan 2 satır x 3 fotoğraf = 6 fotoğraf -->
+    <section class="grid-six-section" aria-label="Öne Çıkan Ürünler">
+      <div class="grid-six">
+        <article class="grid-six-item">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="MacBook Pro" loading="lazy" />
+          <div class="grid-overlay">
+            <h2>MacBook Pro</h2>
+            <p>Mind-blowing. Head-turning.</p>
+          </div>
+        </article>
+        <article class="grid-six-item">
+          <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=80" alt="iPad Pro" loading="lazy" />
+          <div class="grid-overlay">
+            <h2>iPad Pro</h2>
+            <p>Thinpossible.</p>
+          </div>
+        </article>
+        <article class="grid-six-item">
+          <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=900&q=80" alt="Apple Watch" loading="lazy" />
+          <div class="grid-overlay">
+            <h2>Apple Watch</h2>
+            <p>Smarter. Brighter. Mightier.</p>
+          </div>
+        </article>
+        <article class="grid-six-item">
+          <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=900&q=80" alt="AirPods Pro" loading="lazy" />
+          <div class="grid-overlay">
+            <h2>AirPods Pro</h2>
+            <p>Adaptive Audio. Now playing.</p>
+          </div>
+        </article>
+        <article class="grid-six-item">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80" alt="iMac" loading="lazy" />
+          <div class="grid-overlay">
+            <h2>iMac</h2>
+            <p>Packed with more juice.</p>
+          </div>
+        </article>
+        <article class="grid-six-item">
+          <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=900&q=80" alt="iPhone 15" loading="lazy" />
+          <div class="grid-overlay">
+            <h2>iPhone 15</h2>
+            <p>New camera. New design.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Satır: col-6 bölünmüş 2 fotoğraf, 2 satır şeklinde toplam 4 fotoğraf, aralarında margin -->
+    <section class="grid-four-section" aria-label="Apple Ekosistemi">
+      <div class="grid-four">
+        <article class="grid-four-item">
+          <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1100&q=80" alt="Apple Studio" loading="lazy" />
+          <div class="grid-four-caption">
+            <h3>Mac Studio</h3>
+            <p>Supercharged by M2 Max and M2 Ultra.</p>
+          </div>
+        </article>
+        <article class="grid-four-item">
+          <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?auto=format&fit=crop&w=1100&q=80" alt="iPhone Pro Camera" loading="lazy" />
+          <div class="grid-four-caption">
+            <h3>Pro Camera</h3>
+            <p>Capture the unbelievable.</p>
+          </div>
+        </article>
+        <article class="grid-four-item">
+          <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=1100&q=80" alt="Apple Watch Ultra" loading="lazy" />
+          <div class="grid-four-caption">
+            <h3>Watch Ultra 2</h3>
+            <p>Next-level adventure.</p>
+          </div>
+        </article>
+        <article class="grid-four-item">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1100&q=80" alt="AirPods Max" loading="lazy" />
+          <div class="grid-four-caption">
+            <h3>AirPods Max</h3>
+            <p>High-fidelity sound.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Satır: Boyu 1000px olan yatayda kayan carousel, her fotoğrafın solunda buton, Apple TV+ dizileri, 5 sn'de bir yumuşak geçiş -->
+    <section class="tv-carousel-section" aria-label="Apple TV+ Dizileri">
+      <div class="tv-carousel-viewport" id="tvCarouselViewport">
+        <div class="tv-carousel-track" id="tvCarouselTrack">
+          <!-- Slide 1: Severance -->
+          <article class="tv-slide" style="--bg-grad: linear-gradient(135deg, #0b1d26 0%, #193c47 50%, #091318 100%);">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1600&q=80" alt="Severance Apple TV+" class="tv-slide-bg" loading="lazy" />
+            <div class="tv-slide-overlay">
+              <button class="tv-watch-btn" type="button">Stream Now</button>
+              <div class="tv-slide-info">
+                <span class="tv-badge">Apple TV+ Original</span>
+                <h2>Severance</h2>
+                <p>Gerilim · İş ve özel hayat anıları cerrahi olarak ayrılan çalışanların gizemi.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: Ted Lasso -->
+          <article class="tv-slide" style="--bg-grad: linear-gradient(135deg, #1b3b1a 0%, #2f6b2d 50%, #0f2110 100%);">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&q=80" alt="Ted Lasso Apple TV+" class="tv-slide-bg" loading="lazy" />
+            <div class="tv-slide-overlay">
+              <button class="tv-watch-btn" type="button">Stream Now</button>
+              <div class="tv-slide-info">
+                <span class="tv-badge">Apple TV+ Original</span>
+                <h2>Ted Lasso</h2>
+                <p>Komedi · İyimser bir Amerikan futbolu koçunun İngiltere Premier Lig macerası.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: Silo -->
+          <article class="tv-slide" style="--bg-grad: linear-gradient(135deg, #2b2118 0%, #4d3a28 50%, #140f0b 100%);">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80" alt="Silo Apple TV+" class="tv-slide-bg" loading="lazy" />
+            <div class="tv-slide-overlay">
+              <button class="tv-watch-btn" type="button">Stream Now</button>
+              <div class="tv-slide-info">
+                <span class="tv-badge">Apple TV+ Original</span>
+                <h2>Silo</h2>
+                <p>Bilim Kurgu · Yerin yüzlerce kat altında yaşayan son insanların hayatta kalma mücadelesi.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4: Foundation -->
+          <article class="tv-slide" style="--bg-grad: linear-gradient(135deg, #120d26 0%, #2a1e5c 50%, #090614 100%);">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80" alt="Foundation Apple TV+" class="tv-slide-bg" loading="lazy" />
+            <div class="tv-slide-overlay">
+              <button class="tv-watch-btn" type="button">Stream Now</button>
+              <div class="tv-slide-info">
+                <span class="tv-badge">Apple TV+ Original</span>
+                <h2>Foundation</h2>
+                <p>Bilim Kurgu · Galaktik İmparatorluğun çöküşünü engellemeye çalışan bir grup sürgün.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 5: The Morning Show -->
+          <article class="tv-slide" style="--bg-grad: linear-gradient(135deg, #2b1018 0%, #5e1f32 50%, #14070b 100%);">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=80" alt="The Morning Show Apple TV+" class="tv-slide-bg" loading="lazy" />
+            <div class="tv-slide-overlay">
+              <button class="tv-watch-btn" type="button">Stream Now</button>
+              <div class="tv-slide-info">
+                <span class="tv-badge">Apple TV+ Original</span>
+                <h2>The Morning Show</h2>
+                <p>Drama · Amerika'nın en çok izlenen sabah haber programının perde arkası.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tv-dots" id="tvDots" aria-label="Slayt Kontrolleri"></div>
+      </div>
+    </section>
+
+    <!-- 6. Satır: Boyu 500px olan yatayda kayan carousel, her kartın arası 20px margin -->
+    <section class="mini-carousel-section" aria-label="Apple Servisleri ve Deneyimler">
+      <div class="mini-carousel-viewport" id="miniCarouselViewport">
+        <div class="mini-carousel-track" id="miniCarouselTrack">
+          <article class="mini-card">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Apple Music" loading="lazy" />
+            <div class="mini-card-label">Apple Music</div>
+          </article>
+          <article class="mini-card">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="Apple Arcade" loading="lazy" />
+            <div class="mini-card-label">Apple Arcade</div>
+          </article>
+          <article class="mini-card">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Apple Fitness+" loading="lazy" />
+            <div class="mini-card-label">Apple Fitness+</div>
+          </article>
+          <article class="mini-card">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80" alt="Apple News+" loading="lazy" />
+            <div class="mini-card-label">Apple News+</div>
+          </article>
+          <article class="mini-card">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="iCloud+" loading="lazy" />
+            <div class="mini-card-label">iCloud+</div>
+          </article>
+          <article class="mini-card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="Apple Pay" loading="lazy" />
+            <div class="mini-card-label">Apple Pay</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- En son satır: Footer (5 ayrı column, her column'da 10 menü listesi, ortalanmış) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Shop and Learn</h4>
+          <ul>
+            <li><a href="#">Store</a></li>
+            <li><a href="#">Mac</a></li>
+            <li><a href="#">iPad</a></li>
+            <li><a href="#">iPhone</a></li>
+            <li><a href="#">Watch</a></li>
+            <li><a href="#">Vision</a></li>
+            <li><a href="#">AirPods</a></li>
+            <li><a href="#">TV &amp; Home</a></li>
+            <li><a href="#">AirTag</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Apple Wallet</h4>
+          <ul>
+            <li><a href="#">Wallet</a></li>
+            <li><a href="#">Apple Card</a></li>
+            <li><a href="#">Apple Pay</a></li>
+            <li><a href="#">Apple Cash</a></li>
+            <li><a href="#">Order Status</a></li>
+            <li><a href="#">Financing</a></li>
+            <li><a href="#">Apple Trade In</a></li>
+            <li><a href="#">Ways to Buy</a></li>
+            <li><a href="#">Shopping Help</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account &amp; Entertainment</h4>
+          <ul>
+            <li><a href="#">Manage Your Apple ID</a></li>
+            <li><a href="#">Apple Store Account</a></li>
+            <li><a href="#">iCloud.com</a></li>
+            <li><a href="#">Apple One</a></li>
+            <li><a href="#">Apple TV+</a></li>
+            <li><a href="#">Apple Music</a></li>
+            <li><a href="#">Apple Arcade</a></li>
+            <li><a href="#">Apple Fitness+</a></li>
+            <li><a href="#">Apple News+</a></li>
+            <li><a href="#">Apple Podcasts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Apple Store</h4>
+          <ul>
+            <li><a href="#">Find a Store</a></li>
+            <li><a href="#">Genius Bar</a></li>
+            <li><a href="#">Today at Apple</a></li>
+            <li><a href="#">Group Reservations</a></li>
+            <li><a href="#">Apple Camp</a></li>
+            <li><a href="#">Apple Store App</a></li>
+            <li><a href="#">Certified Refurbished</a></li>
+            <li><a href="#">Carrier Deals</a></li>
+            <li><a href="#">Business</a></li>
+            <li><a href="#">Education</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Apple</h4>
+          <ul>
+            <li><a href="#">Newsroom</a></li>
+            <li><a href="#">Apple Leadership</a></li>
+            <li><a href="#">Career Opportunities</a></li>
+            <li><a href="#">Investors</a></li>
+            <li><a href="#">Ethics &amp; Compliance</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Contact Apple</a></li>
+            <li><a href="#">Environment</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 Apple Inc. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
